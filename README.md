@@ -25,13 +25,22 @@ No API keys required for 23 of 34 sources. Install it, point your MCP client at 
 
 ## Get Started
 
+**Install**
+
+The package is not published on PyPI, so install it from GitHub. It needs Python 3.11 or newer.
+
+```bash
+python3 -m venv civic-data
+civic-data/bin/pip install git+https://github.com/EricGrill/mcp-civic-data.git
+```
+
 **Claude Desktop / Claude Code**
 
 ```json
 {
   "mcpServers": {
     "civic-data": {
-      "command": "python3",
+      "command": "/path/to/civic-data/bin/python",
       "args": ["-m", "mcp_govt_api"],
       "env": {
         "OPENWEATHER_API_KEY": "optional",
@@ -52,8 +61,7 @@ No API keys required for 23 of 34 sources. Install it, point your MCP client at 
 **Standalone**
 
 ```bash
-pip install mcp-civic-data
-python3 -m mcp_govt_api
+civic-data/bin/python -m mcp_govt_api
 ```
 
 ---
